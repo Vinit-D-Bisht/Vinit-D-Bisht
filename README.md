@@ -12,6 +12,7 @@
 - Docker & Observability
 - K8s
 - AWS & Azure
+- New Technologies
 
 ## Tech Stack
 - Linux
